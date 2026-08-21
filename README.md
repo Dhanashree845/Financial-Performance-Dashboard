@@ -72,21 +72,6 @@ The project uses the **Financial Sample** dataset containing information related
 - Dates
 - Discounts
 
-## Project Structure
-
-Financial_Dashboard
-│
-├── Dataset
-│   └── Financial Sample.xlsx
-│
-├── PowerBI
-│   └── Financial_Performance_Dashboard.pbix
-│
-├── Screenshots
-│   └── Dashboard.png
-│
-└── README.md
-
 ## How to Use
 
 1. Download or clone this repository.
@@ -105,7 +90,7 @@ Financial_Dashboard
 - Business Insight Generation
 - Data-driven Decision Making
 
-## Author
+## Project By
 
 **Dhanashree Kamble**
 
